@@ -1,0 +1,83 @@
+.click-wheel {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e8e8e8 0%, #d0d0d0 100%);
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.1),
+    0 2px 4px rgba(255, 255, 255, 0.8),
+    0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: grab;
+  user-select: none;
+  position: relative;
+  touch-action: none;
+}
+
+.click-wheel:active {
+  cursor: grabbing;
+}
+
+.click-wheel-center {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+  box-shadow:
+    inset 0 -2px 4px rgba(0, 0, 0, 0.1),
+    0 2px 4px rgba(0, 0, 0, 0.15);
+  border: none;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  z-index: 2;
+}
+
+.click-wheel-center:hover {
+  background: linear-gradient(135deg, #ffffff 0%, #e8e8e8 100%);
+}
+
+.click-wheel-center:active {
+  transform: scale(0.95);
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.15),
+    0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.click-wheel-center:focus {
+  outline: none;
+}
+
+.click-wheel-center:focus-visible {
+  box-shadow:
+    inset 0 -2px 4px rgba(0, 0, 0, 0.1),
+    0 2px 4px rgba(0, 0, 0, 0.15),
+    0 0 0 3px rgba(0, 122, 255, 0.4);
+}
+
+.wheel-label {
+  position: absolute;
+  font-size: 8px;
+  color: #666;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 500;
+  pointer-events: none;
+  user-select: none;
+}
+
+.wheel-label.top {
+  top: 14px;
+}
+
+.wheel-label.bottom {
+  bottom: 14px;
+}
+
+.wheel-label.left {
+  left: 14px;
+}
+
+.wheel-label.right {
+  right: 14px;
+}

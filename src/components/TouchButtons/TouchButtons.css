@@ -1,0 +1,46 @@
+.touch-buttons {
+  display: flex;
+  justify-content: space-around;
+  width: 180px;
+  padding: 8px 0;
+  gap: 4px;
+}
+
+.touch-button {
+  background: transparent;
+  border: none;
+  color: #ff6600;
+  font-size: 9px;
+  padding: 6px 10px;
+  cursor: pointer;
+  text-shadow: 0 0 6px rgba(255, 140, 0, 0.8);
+  transition: all 0.1s ease;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  user-select: none;
+}
+
+.touch-button:hover {
+  text-shadow:
+    0 0 8px rgba(255, 140, 0, 1),
+    0 0 16px rgba(255, 140, 0, 0.6);
+}
+
+.touch-button:active {
+  text-shadow:
+    0 0 10px rgba(255, 140, 0, 1),
+    0 0 20px rgba(255, 140, 0, 0.8),
+    0 0 30px rgba(255, 140, 0, 0.4);
+  transform: scale(0.95);
+}
+
+.touch-button:focus {
+  outline: none;
+}
+
+.touch-button:focus-visible {
+  outline: 2px solid rgba(255, 140, 0, 0.5);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
